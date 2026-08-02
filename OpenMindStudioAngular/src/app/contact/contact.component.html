@@ -1,0 +1,41 @@
+<section class="contact-section">
+  <div class="contact-card">
+    <div class="section-title">Contact</div>
+    <h2>Build your next AI product with confidence.</h2>
+    <p>
+      Whether you are validating your first workflow or scaling an enterprise-ready assistant,
+      OpenMind Studio gives your team a faster path to an intelligent product story.
+    </p>
+
+    <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" class="contact-form">
+      <label>
+        <span>Name</span>
+        <input type="text" formControlName="name" placeholder="Your name" />
+        <small *ngIf="submitted && f['name'].errors?.['required']">Name is required.</small>
+        <small *ngIf="submitted && f['name'].errors?.['minlength']">Name should be at least 2 characters.</small>
+      </label>
+
+      <label>
+        <span>Email</span>
+        <input type="email" formControlName="email" placeholder="you@company.com" />
+        <small *ngIf="submitted && f['email'].errors?.['required']">Email is required.</small>
+        <small *ngIf="submitted && f['email'].errors?.['email']">Enter a valid email address.</small>
+      </label>
+
+      <label>
+        <span>Company</span>
+        <input type="text" formControlName="company" placeholder="Company name" />
+        <small *ngIf="submitted && f['company'].errors?.['required']">Company is required.</small>
+      </label>
+
+      <label>
+        <span>Project details</span>
+        <textarea rows="5" formControlName="message" placeholder="Tell us about your AI initiative"></textarea>
+        <small *ngIf="submitted && f['message'].errors?.['required']">Please add a brief project description.</small>
+        <small *ngIf="submitted && f['message'].errors?.['minlength']">Message should be at least 10 characters.</small>
+      </label>
+
+      <button class="btn btn-primary" type="submit">Request a consultation</button>
+    </form>
+  </div>
+</section>

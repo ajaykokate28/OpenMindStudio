@@ -1,0 +1,10 @@
+<section class="testimonials-section">
+  <div class="section-title">Testimonials</div>
+  <div class="testimonial-grid">
+    <article class="testimonial-card" *ngFor="let item of testimonials">
+      <p>“{{ item.quote }}”</p>
+      <div class="testimonial-author">{{ item.author }}</div>
+      <div class="testimonial-role">{{ item.role }}</div>
+    </article>
+  </div>
+</section>

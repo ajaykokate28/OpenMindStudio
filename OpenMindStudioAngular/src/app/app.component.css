@@ -1,0 +1,113 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+.page-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px 60px;
+}
+
+.page-shell.theme-dark {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.22), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(139, 92, 246, 0.24), transparent 32%),
+    linear-gradient(135deg, #07111f 0%, #0a1830 42%, #0d2544 100%);
+  color: #f5f9ff;
+}
+
+.page-shell.theme-light {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.22), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(139, 92, 246, 0.18), transparent 34%),
+    linear-gradient(135deg, #f4f8ff 0%, #e9f0fb 45%, #f9fbff 100%);
+  color: #0d1b2d;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 0 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #38bdf8, #8b5cf6);
+  color: #05111c;
+  font-weight: 900;
+}
+
+.nav-links,
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-links a,
+.nav-cta,
+.theme-toggle {
+  color: inherit;
+  text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-cta:hover,
+.theme-toggle:hover {
+  color: #8dd8ff;
+}
+
+.nav-cta,
+.theme-toggle {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(255,255,255,0.05);
+  cursor: pointer;
+}
+
+.page-shell.theme-light .nav-cta,
+.page-shell.theme-light .theme-toggle {
+  border-color: rgba(13, 27, 45, 0.14);
+  background: rgba(13, 27, 45, 0.06);
+}
+
+main {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .topbar {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

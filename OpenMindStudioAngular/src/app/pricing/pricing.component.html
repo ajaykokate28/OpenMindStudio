@@ -1,0 +1,53 @@
+<section class="pricing-section">
+  <div class="section-title">Pricing</div>
+
+  <div class="pricing-grid">
+    <article class="pricing-card" *ngFor="let plan of plans">
+      <h3>{{ plan.name }}</h3>
+      <div class="price">{{ plan.price }}</div>
+      <p>{{ plan.description }}</p>
+      <ul>
+        <li *ngFor="let item of plan.features">{{ item }}</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="comparison-card">
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>Capability</th>
+          <th>Starter</th>
+          <th>Growth</th>
+          <th>Enterprise</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>AI endpoints</td>
+          <td>1</td>
+          <td>5</td>
+          <td>Unlimited</td>
+        </tr>
+        <tr>
+          <td>Azure OpenAI integration</td>
+          <td>Basic</td>
+          <td>Advanced</td>
+          <td>Custom</td>
+        </tr>
+        <tr>
+          <td>Workflow model</td>
+          <td>Static starter</td>
+          <td>Hybrid orchestration</td>
+          <td>Dedicated enterprise flows</td>
+        </tr>
+        <tr>
+          <td>Support</td>
+          <td>Email</td>
+          <td>Priority</td>
+          <td>Dedicated success team</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
