@@ -1,6 +1,0 @@
-@DotNetAIStarter_HostAddress = http://localhost:5262
-
-GET {{DotNetAIStarter_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
