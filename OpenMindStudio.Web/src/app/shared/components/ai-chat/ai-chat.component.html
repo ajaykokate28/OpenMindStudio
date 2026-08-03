@@ -1,0 +1,20 @@
+<section class="ai-chat-card">
+  <h2>AI Chat</h2>
+
+  <form [formGroup]="chatForm" (ngSubmit)="submit()">
+    <label for="prompt">Prompt</label>
+    <textarea id="prompt" formControlName="prompt" rows="4"></textarea>
+
+    <label for="context">Context</label>
+    <textarea id="context" formControlName="context" rows="3"></textarea>
+
+    <button type="submit" [disabled]="isLoading">
+      {{ isLoading ? 'Sending...' : 'Send' }}
+    </button>
+  </form>
+
+  <div class="response-box" *ngIf="responseText">
+    <strong>Response:</strong>
+    <p>{{ responseText }}</p>
+  </div>
+</section>
